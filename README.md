@@ -6,6 +6,10 @@ applications, including myBCA, BRImo, and Livin' by Mandiri.
 This project combines machine learning sentiment classification,
 rule-based complaint categorization, and an interactive Streamlit dashboard.
 
+## Project Documentation
+
+- [Product Requirements Document (PRD)](docs/PRD.md)
+
 ## Project Links
 
 - [Live Dashboard](https://digital-banking-review-analysis.streamlit.app/)
