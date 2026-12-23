@@ -6,6 +6,11 @@ applications, including myBCA, BRImo, and Livin' by Mandiri.
 This project combines machine learning sentiment classification,
 rule-based complaint categorization, and an interactive Streamlit dashboard.
 
+## Project Links
+
+- [Live Dashboard](https://digital-banking-review-analysis.streamlit.app/)
+- [GitHub Repository](https://github.com/AntoniusChandra/digital-banking-review-analysis)
+
 ## Project Objectives
 
 - Classify customer reviews into negative, neutral, and positive sentiments.
@@ -256,8 +261,3 @@ previously exported Colab inference results.
 The dashboard is intended as an educational demonstration of NLP
 and customer review analytics, not an official assessment of the banks.
 
-## Author
-
-Antonius Chandra
-
-AI Course Final Project — December 2026
