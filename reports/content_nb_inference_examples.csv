@@ -1,0 +1,11 @@
+content,processed_text,predicted_sentiment,confidence,recognized_features,zero_vector,prob_negative,prob_neutral,prob_positive
+"Aplikasi sangat bagus, transfer cepat dan mudah.","aplikasi sangat bagus, transfer cepat dan mudah.",positive,0.9782730990301132,11,False,0.007664228753725243,0.014062672216162697,0.9782730990301132
+Aplikasi sering error dan tidak bisa login.,aplikasi sering error dan tidak bisa login.,negative,0.6961005834507555,13,False,0.6961005834507555,0.2522646098821084,0.051634806667136844
+Saya baru saja mengunduh aplikasi ini.,saya baru saja mengunduh aplikasi ini.,negative,0.40985317852152287,8,False,0.40985317852152287,0.2855368551700339,0.3046099663084431
+Bagus tapi sering lemot saat transaksi.,bagus tapi sering lemot saat transaksi.,negative,0.5359337292381429,10,False,0.5359337292381429,0.1562616389952614,0.30780463176659445
+Tolong tambahkan fitur tarik tunai tanpa kartu.,tolong tambahkan fitur tarik tunai tanpa kartu.,neutral,0.7213058521817693,13,False,0.15096140270333427,0.7213058521817693,0.12773274511489582
+Sangat membantu untuk transaksi sehari-hari.,sangat membantu untuk transaksi sehari-hari.,positive,0.90081538464992,11,False,0.03688747722706861,0.062297138123013074,0.90081538464992
+Sudah update tapi masih tidak bisa dibuka.,sudah update tapi masih tidak bisa dibuka.,negative,0.5521678278008687,13,False,0.5521678278008687,0.4040586802857333,0.04377349191339969
+Baguuuus banget 👍,baguuuus banget 👍,negative,0.547277558484328,1,False,0.547277558484328,0.11694121258428082,0.33578122893139073
+Biasa saja.,biasa saja.,positive,0.4605086207410311,2,False,0.3048402537442165,0.23465112551475234,0.4605086207410311
+Semoga aplikasinya semakin baik.,semoga aplikasinya semakin baik.,positive,0.7792564029283879,4,False,0.10335993776209751,0.11738365930951601,0.7792564029283879

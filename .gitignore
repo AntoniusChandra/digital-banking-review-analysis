@@ -1,0 +1,44 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Development and testing cache
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Log files
+*.log
+
+# Raw datasets
+data/raw/
+
+# Annotation datasets
+data/annotation/
+
+# Processed datasets used for training and analysis
+data/processed/*
+
+# Keep dataset required by Streamlit
+!data/processed/dashboard_dataset.csv
